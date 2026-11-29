@@ -1,0 +1,13 @@
+{
+  "name": "wellfound-jobs-search",
+  "displayName": "Wellfound Jobs Scraper & API - AngelList Startup Jobs, Equity",
+  "description": "Scrape Wellfound (AngelList) startup jobs by role, city and remote, newest first: salary, equity, startup stage, size and funding. No login or API key.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Anshuman Atrey",
+    "url": "https://apify.com/anshumanatrey"
+  },
+  "homepage": "https://apify.com/anshumanatrey/wellfound-jobs-search",
+  "repository": "https://github.com/AnshumanAtrey/wellfound-jobs-search",
+  "license": "MIT"
+}

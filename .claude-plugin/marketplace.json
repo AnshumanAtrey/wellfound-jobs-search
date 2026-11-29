@@ -1,0 +1,14 @@
+{
+  "name": "wellfound-jobs-search",
+  "owner": {
+    "name": "Anshuman Atrey",
+    "url": "https://apify.com/anshumanatrey"
+  },
+  "plugins": [
+    {
+      "name": "wellfound-jobs-search",
+      "source": "./",
+      "description": "Scrape Wellfound (AngelList) startup jobs by role, city and remote, newest first: salary, equity, startup stage, size and funding. No login or API key."
+    }
+  ]
+}
